@@ -1,8 +1,23 @@
 [Главная страница Webcontrol](https://stadid.github.io/webcontrol/) | [Репозиторий GitHub](https://github.com/stadid/webcontrol/) | [Канал в Telegram](https://t.me/webcontrol_app) | [RSS](./feed.xml) | [🌐 Translate (Google)](https://stadid-github-io.translate.goog/webcontrol-news/?_x_tr_sl=ru&_x_tr_tl=en&_x_tr_hl=en)
 
-**Архив по годам:** [2026](./2026.html) (43) • [2025](./2025.html) (24) • [2024](./2024.html) (85) • [2023](./2023.html) (49)
+**Архив по годам:** [2026](./2026.html) (44) • [2025](./2025.html) (24) • [2024](./2024.html) (85) • [2023](./2023.html) (49)
 
-*Обновлено: 03.12.26 01:00 (МСК)*
+*Обновлено: 04.12.26 04:27 (МСК)*
+
+---
+
+### 2026-12-03
+
+Все инструкции по настройке внешних сервисов "зашиты" в  Webcontrol и доступны без интернета.
+
+В очередной раз, хочу обратить внимание, что все инструкции по настройке внешних сервисов (Telegram, NTFY, VPNKI, SMS)  в виде PDF файлов уже "зашиты" в Webcontrol и доступны без подключения к интернету. 
+
+Инструкции весьма подробные с картинками и стрелочками )))))).
+Очень прошу не пренебрегать их чтением, если  надо настроить подключение Webcontrol к тому или иному сервису.
+
+<img src="./images/291_AQADriFrG61BiUh-.jpg" alt="Изображение к посту" onclick="openTgLightbox(this.src)" title="Нажмите для увеличения" style="max-height: 220px; max-width: 100%; width: auto; height: auto; border-radius: 6px; margin: 0 8px 8px 0; border: 1px solid #d0d7de; cursor: zoom-in;"><img src="./images/292_AQADryFrG61BiUh-.jpg" alt="Изображение к посту" onclick="openTgLightbox(this.src)" title="Нажмите для увеличения" style="max-height: 220px; max-width: 100%; width: auto; height: auto; border-radius: 6px; margin: 0 8px 8px 0; border: 1px solid #d0d7de; cursor: zoom-in;"><img src="./images/293_AQADsCFrG61BiUh-.jpg" alt="Изображение к посту" onclick="openTgLightbox(this.src)" title="Нажмите для увеличения" style="max-height: 220px; max-width: 100%; width: auto; height: auto; border-radius: 6px; margin: 0 8px 8px 0; border: 1px solid #d0d7de; cursor: zoom-in;"><img src="./images/294_AQADsSFrG61BiUh-.jpg" alt="Изображение к посту" onclick="openTgLightbox(this.src)" title="Нажмите для увеличения" style="max-height: 220px; max-width: 100%; width: auto; height: auto; border-radius: 6px; margin: 0 8px 8px 0; border: 1px solid #d0d7de; cursor: zoom-in;">
+
+[Открыть в Telegram](https://t.me/webcontrol_app/291)
 
 ---
 
@@ -245,21 +260,7 @@ https://aliexpress.ru/item/1005011868010866.html
 
 ---
 
-### 2026-07-16
-
-Как вам такое будущее?
-
-Лично мне не нравится. Автоматизация всего и вся должна быть разумной. При усложнении системы возрастает вероятность отказа. А если учесть ориентированность любого производителя на увеличение продаж и прибыли и наши трудности с запасными частями, то риски остаться без отопления в случае отказа только возрастают. 
-
-Я не против прогресса, и по мнению людей, с большим опытом работы с Vaillant, серия конденсатников CS очень хороша в автоматической адаптации к системе отопления, но такое ставить лично себе в текущих условиях  я бы категорически не стал.
-
-<img src="./images/271_export.jpg" alt="Изображение к посту" onclick="openTgLightbox(this.src)" title="Нажмите для увеличения" style="max-height: 220px; max-width: 100%; width: auto; height: auto; border-radius: 6px; margin: 0 8px 8px 0; border: 1px solid #d0d7de; cursor: zoom-in;">
-
-[Открыть в Telegram](https://t.me/webcontrol_app/271)
-
----
-
-**Архив по годам:** [2026](./2026.html) (43) • [2025](./2025.html) (24) • [2024](./2024.html) (85) • [2023](./2023.html) (49)
+**Архив по годам:** [2026](./2026.html) (44) • [2025](./2025.html) (24) • [2024](./2024.html) (85) • [2023](./2023.html) (49)
 
 
 <div id="tg-lightbox" onclick="closeTgLightbox()" style="display:none; position:fixed; z-index:9999; left:0; top:0; width:100%; height:100%; background:rgba(0,0,0,0.85); align-items:center; justify-content:center; cursor:zoom-out; padding:20px; box-sizing:border-box;">

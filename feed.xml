@@ -5,8 +5,25 @@
     <link>https://stadid.github.io/webcontrol-news/</link>
     <description>Новости и анонсы Webcontrol из Telegram-канала @webcontrol_app</description>
     <language>ru</language>
-    <lastBuildDate>Wed, 02 Dec 2026 22:00:14 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 01:27:14 +0000</lastBuildDate>
     <atom:link href="https://stadid.github.io/webcontrol-news/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Все инструкции по настройке внешних сервисов "зашиты" в  Webcontrol и доступны без интернета.</title>
+      <link>https://t.me/webcontrol_app/291</link>
+      <guid isPermaLink="true">https://t.me/webcontrol_app/291</guid>
+      <pubDate>Thu, 03 Dec 2026 14:04:53 +0000</pubDate>
+      <description>&lt;p&gt;Все инструкции по настройке внешних сервисов &amp;quot;зашиты&amp;quot; в  Webcontrol и доступны без интернета.&lt;br&gt;
+&lt;br&gt;
+В очередной раз, хочу обратить внимание, что все инструкции по настройке внешних сервисов (Telegram, NTFY, VPNKI, SMS)  в виде PDF файлов уже &amp;quot;зашиты&amp;quot; в Webcontrol и доступны без подключения к интернету. &lt;br&gt;
+&lt;br&gt;
+Инструкции весьма подробные с картинками и стрелочками )))))).&lt;br&gt;
+Очень прошу не пренебрегать их чтением, если  надо настроить подключение Webcontrol к тому или иному сервису.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://stadid.github.io/webcontrol-news/images/291_AQADriFrG61BiUh-.jpg" alt="Изображение к посту"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://stadid.github.io/webcontrol-news/images/292_AQADryFrG61BiUh-.jpg" alt="Изображение к посту"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://stadid.github.io/webcontrol-news/images/293_AQADsCFrG61BiUh-.jpg" alt="Изображение к посту"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://stadid.github.io/webcontrol-news/images/294_AQADsSFrG61BiUh-.jpg" alt="Изображение к посту"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://t.me/webcontrol_app/291"&gt;Открыть в Telegram&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>На reddit в разделе r/selfhosted вышел мой пост о Webcontrol.</title>
       <link>https://t.me/webcontrol_app/290</link>
