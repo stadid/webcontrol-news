@@ -5,8 +5,41 @@
     <link>https://stadid.github.io/webcontrol-news/</link>
     <description>Новости и анонсы Webcontrol из Telegram-канала @webcontrol_app</description>
     <language>ru</language>
-    <lastBuildDate>Sun, 06 Dec 2026 01:53:57 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 21:51:08 +0000</lastBuildDate>
     <atom:link href="https://stadid.github.io/webcontrol-news/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Важно! Особенности настройки адаптеров из проекта ebusd-adaper.eu при работе совместно с Webcontr...</title>
+      <link>https://t.me/webcontrol_app/296</link>
+      <guid isPermaLink="true">https://t.me/webcontrol_app/296</guid>
+      <pubDate>Sun, 06 Dec 2026 12:19:18 +0000</pubDate>
+      <description>&lt;p&gt;Важно! Особенности настройки адаптеров из проекта ebusd-adaper.eu при работе совместно с Webcontrol. (продолжение)&lt;br&gt;
+&lt;br&gt;
+Начало https://t.me/webcontrol_app/295&lt;br&gt;
+&lt;br&gt;
+Наиболее вероятной причиной такого поведения является несовместимость улучшенного протокола устаревшей версии ebusd 23.3 установленной в Webcontrol, с версией протокола, используемого в свежих прошивках адаптера.  &lt;br&gt;
+&lt;br&gt;
+При использовании TCP соединения между ebusd и адаптером при использовании plain protocol важно обеспечить стабильность соединения и минимальные задержки (перейти с Wifi на Ethernet), иначе могут пойти ошибки обмена по шине. А лучше переключить адаптер в USB режим (USB serial).&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://t.me/webcontrol_app/296"&gt;Открыть в Telegram&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Важно! Особенности настройки адаптеров из проекта ebusd-adaper.eu при работе совместно с Webcontr...</title>
+      <link>https://t.me/webcontrol_app/295</link>
+      <guid isPermaLink="true">https://t.me/webcontrol_app/295</guid>
+      <pubDate>Sun, 06 Dec 2026 12:17:16 +0000</pubDate>
+      <description>&lt;p&gt;Важно! Особенности настройки адаптеров из проекта ebusd-adaper.eu при работе совместно с Webcontrol (начало).&lt;br&gt;
+&lt;br&gt;
+Благодаря помощи подписчика Артема, удалось протестировать с Webcontrol адаптер, который предлагает сам создатель проекта ebusd, а именно модель Shield C5 с наиболее свежей на данный момент прошивкой (build 20261109). &lt;br&gt;
+&lt;br&gt;
+Как оказалось, при подключении адаптера через TCP и использовании “улучшенного протокола” (enhanced protocol) обмена между ebusd и микроконтроллером адаптера, обмен данными нестабилен, что выражается в частых ошибках чтения параметров устройств, неполном результате сканирования устройств по шине, причем само соединение по шине ebus стабильно (reconnects=0).&lt;br&gt;
+&lt;br&gt;
+Решением проблемы в данном случае является переключение в настройках адаптера протокола обмена с “enhanced protocol” на “plain protocol” (обычный протокол) и изменение опций ebusd в Webcontrol c&lt;br&gt;
+-d ens:192.168.1.4:9999 на &lt;br&gt;
+-d 192.168.1.4:9999&lt;br&gt;
+где 192.168.1.4 – адрес адаптера,&lt;br&gt;
+а 9999 – порт по умолчанию.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://stadid.github.io/webcontrol-news/images/295_AQAD9yVrGytisEh-.jpg" alt="Изображение к посту"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://t.me/webcontrol_app/295"&gt;Открыть в Telegram&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Все инструкции по настройке внешних сервисов "зашиты" в  Webcontrol и доступны без интернета.</title>
       <link>https://t.me/webcontrol_app/291</link>
