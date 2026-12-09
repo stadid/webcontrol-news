@@ -1,8 +1,22 @@
 [Главная страница Webcontrol](https://stadid.github.io/webcontrol/) | [Репозиторий GitHub](https://github.com/stadid/webcontrol/) | [Канал в Telegram](https://t.me/webcontrol_app) | [RSS](./feed.xml) | [🌐 Translate (Google)](https://stadid-github-io.translate.goog/webcontrol-news/?_x_tr_sl=ru&_x_tr_tl=en&_x_tr_hl=en)
 
-**Архив по годам:** [2026](./2026.html) (46) • [2025](./2025.html) (24) • [2024](./2024.html) (85) • [2023](./2023.html) (49)
+**Архив по годам:** [2026](./2026.html) (47) • [2025](./2025.html) (24) • [2024](./2024.html) (85) • [2023](./2023.html) (49)
 
-*Обновлено: 09.12.26 05:06 (МСК)*
+*Обновлено: 09.12.26 21:22 (МСК)*
+
+---
+
+### 2026-12-09
+
+Webcontrol неожиданно попал в выпуск от 8 декабря англоязычного YouTube-канала GitHub Awesome, который ежедневно обозревает всякие open-source проекты.
+
+Вот ссылка на ролик: 
+https://youtu.be/0n9wH-crdNg?si=MnlhXf9R9WIOzZLS
+Таймкод: 12:48
+
+В практическом плане это не значит ничего, т.к. GitHub Awesome это просто обзорщики, которые гребут новые проекты с Гитхаб, делают с помощью ИИ краткую выжимку для каждого и запихивают это в свои дайджесты с платной подпиской у них на сайте и бесплатным роликом на YouTube. Прибежало с YouTube вчера 20 посетителей на ГитХаб, посмотрело и убежало))))))
+
+[Открыть в Telegram](https://t.me/webcontrol_app/297)
 
 ---
 
@@ -252,23 +266,7 @@ https://aliexpress.ru/item/1005011868010866.html
 
 ---
 
-### 2026-08-09
-
-Особенности отображения температур в Webcontrol в случае если регулятор 700 серии установлен в котле.
-
-Пополняем копилку знаний по работе Webcontrol с разными конфигурациями отопительных систем. 
-
-Не так давно у Webcontrol появился новый пользователь с редко встречающейся конфигурацией системы – у него регулятор 700-й серии установлен (штатно) прямо в котел. Некоторые модели теплогенераторов предыдущих поколений это позволяют – у них предусмотрена заглушка на передней панели под регулятор, а в комплекте 700-го регулятора идет специальный трех-штыревой соединитель для подключения регулятора к плате котла. Покопался у себя в закромах и даже нашел его чтобы проиллюстрировать этот пост.
-
-Если регулятор установлен в котел, то его внутренний датчик температуры аппаратно отключается и данные температуры не используются для расчета температуры соответствующего контура, даже если регулятор привязан к одной из зон. Учитывается только уличная температура.
-
-<img src="./images/274_export.jpg" alt="Изображение к посту" onclick="openTgLightbox(this.src)" title="Нажмите для увеличения" style="max-height: 220px; max-width: 100%; width: auto; height: auto; border-radius: 6px; margin: 0 8px 8px 0; border: 1px solid #d0d7de; cursor: zoom-in;"><img src="./images/275_export.jpg" alt="Изображение к посту" onclick="openTgLightbox(this.src)" title="Нажмите для увеличения" style="max-height: 220px; max-width: 100%; width: auto; height: auto; border-radius: 6px; margin: 0 8px 8px 0; border: 1px solid #d0d7de; cursor: zoom-in;"><img src="./images/276_export.jpg" alt="Изображение к посту" onclick="openTgLightbox(this.src)" title="Нажмите для увеличения" style="max-height: 220px; max-width: 100%; width: auto; height: auto; border-radius: 6px; margin: 0 8px 8px 0; border: 1px solid #d0d7de; cursor: zoom-in;">
-
-[Открыть в Telegram](https://t.me/webcontrol_app/274)
-
----
-
-**Архив по годам:** [2026](./2026.html) (46) • [2025](./2025.html) (24) • [2024](./2024.html) (85) • [2023](./2023.html) (49)
+**Архив по годам:** [2026](./2026.html) (47) • [2025](./2025.html) (24) • [2024](./2024.html) (85) • [2023](./2023.html) (49)
 
 
 <div id="tg-lightbox" onclick="closeTgLightbox()" style="display:none; position:fixed; z-index:9999; left:0; top:0; width:100%; height:100%; background:rgba(0,0,0,0.85); align-items:center; justify-content:center; cursor:zoom-out; padding:20px; box-sizing:border-box;">
