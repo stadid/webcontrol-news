@@ -5,8 +5,27 @@
     <link>https://stadid.github.io/webcontrol-news/</link>
     <description>Новости и анонсы Webcontrol из Telegram-канала @webcontrol_app</description>
     <language>ru</language>
-    <lastBuildDate>Thu, 10 Dec 2026 09:00:19 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 06:08:41 +0000</lastBuildDate>
     <atom:link href="https://stadid.github.io/webcontrol-news/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Ebusd Вячеслава Батенина</title>
+      <link>https://t.me/webcontrol_app/298</link>
+      <guid isPermaLink="true">https://t.me/webcontrol_app/298</guid>
+      <pubDate>Thu, 10 Dec 2026 13:53:40 +0000</pubDate>
+      <description>&lt;p&gt;Ebusd Вячеслава Батенина&lt;br&gt;
+&lt;br&gt;
+Хочу обратить ваше внимание на проект Вячеслава Батенина BaiMon (https://github.com/slavikb/BaiMon).&lt;br&gt;
+&lt;br&gt;
+Проект BaiMon совершенно незаслуженно остался в тени. Вячеслав проделал огромную работу по превращению спецификаций шины EBUS в код обеспечивающий низкоуровневый обмен по шине (захват шины, CRC, формирование команд).  Т.е. если уж совсем упрощенно – это ebusd только с несколькими зашитыми командами.&lt;br&gt;
+&lt;br&gt;
+Например, BaiMon опрашивает котел (устройство BAI) и считывает из него, например, давление теплоносителя. В ebusd для этого используется загружаемая конфигурация для устройства BAI, тогда как у Вячеслава та же команда формируется на низком уровне. На рисунке я отметил одну и ту же команду в конфигурации EBUSD для BAI (справа) и код Вячеслава (слева).&lt;br&gt;
+&lt;br&gt;
+Т.е. пользуясь уже готовой конфигурацией EBUSD можно написать код опроса с нужными вам параметрами.&lt;br&gt;
+&lt;br&gt;
+На мой взгляд, можно на основе кода Вячеслава сделать эмуляцию VR91 и VR92. Это не будет просто, но техническая основа то уже заложена.&lt;/p&gt;
+&lt;p&gt;📎 Вложение: &lt;a href="https://stadid.github.io/webcontrol-news/files/298_baimon.png"&gt;baimon.png&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://t.me/webcontrol_app/298"&gt;Открыть в Telegram&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Webcontrol неожиданно попал в выпуск от 8 декабря англоязычного YouTube-канала GitHub Awesome, ко...</title>
       <link>https://t.me/webcontrol_app/297</link>
