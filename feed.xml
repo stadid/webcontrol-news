@@ -5,8 +5,22 @@
     <link>https://stadid.github.io/webcontrol-news/</link>
     <description>Новости и анонсы Webcontrol из Telegram-канала @webcontrol_app</description>
     <language>ru</language>
-    <lastBuildDate>Thu, 17 Dec 2026 06:33:15 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 15:21:00 +0000</lastBuildDate>
     <atom:link href="https://stadid.github.io/webcontrol-news/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Как отключить уведомление о техобслуживании для семейства регуляторов VRC720</title>
+      <link>https://t.me/webcontrol_app/299</link>
+      <guid isPermaLink="true">https://t.me/webcontrol_app/299</guid>
+      <pubDate>Thu, 17 Dec 2026 12:31:53 +0000</pubDate>
+      <description>&lt;p&gt;Как отключить уведомление о техобслуживании для семейства регуляторов VRC720&lt;br&gt;
+&lt;br&gt;
+Благодаря деятельному участию подписчика канала Артема, удалось подтвердить дату техобслуживания по умолчанию для семейства VRC720 (1 и 2 поколение). Введение данной даты (01.01.2019) приводит к отключению уведомления о техобслуживании.&lt;br&gt;
+&lt;br&gt;
+Проверить на 3-м поколении 720-х регуляторов нет возможности, но  с высокой долей вероятности можно утверждать что и там эта дата сработает.&lt;br&gt;
+&lt;br&gt;
+Данное наблюдение важно для добавления в Webcontrol управления уведомлением о техобслуживании  для 720-х регуляторов, которое было обещано мною ранее.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://t.me/webcontrol_app/299"&gt;Открыть в Telegram&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Ebusd Вячеслава Батенина</title>
       <link>https://t.me/webcontrol_app/298</link>
